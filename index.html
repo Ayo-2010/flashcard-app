@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcards</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="deck">
+  <header>
+    <div>
+      <h1>Flashcards</h1>
+      <p class="sub">Spanish essentials, one card at a time.</p>
+    </div>
+    <span class="counter" id="counter">1 / 20</span>
+  </header>
+
+  <div class="progress" aria-hidden="true"><span id="barFill"></span></div>
+
+  <div class="scene">
+    <button class="card" id="card" type="button" aria-label="Flip card">
+      <span class="side front">
+        <small>Spanish</small>
+        <strong id="frontText"></strong>
+        <em>Click to flip</em>
+      </span>
+      <span class="side back">
+        <small>English</small>
+        <strong id="backText"></strong>
+        <em>Click to flip back</em>
+      </span>
+    </button>
+  </div>
+
+  <div class="controls">
+    <button class="btn" id="prevBtn" type="button">Previous</button>
+    <button class="btn flip" id="flipBtn" type="button">Flip</button>
+    <button class="btn" id="nextBtn" type="button">Next</button>
+  </div>
+
+  <div class="controls">
+    <button class="btn ghost" id="shuffleBtn" type="button">Shuffle</button>
+    <button class="btn known" id="knownBtn" type="button">Got it</button>
+  </div>
+
+  <p class="status" id="status">Flip the card to check yourself.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
