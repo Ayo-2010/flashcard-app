@@ -2,6 +2,14 @@
 
 A study deck for twenty Spanish words and phrases, with a flip animation and progress tracking.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Twenty cards with Spanish on the front and English on the back
